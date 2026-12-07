@@ -1,0 +1,13 @@
+# Experiment outputs (models, videos, eval results) live in /workspace/outputs
+outputs/
+*.ckpt
+*.safetensors
+*.pt
+*.pth
+*.mp4
+# Lab notes (kept locally; the README is the curated version)
+notes/
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
